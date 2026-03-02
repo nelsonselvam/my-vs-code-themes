@@ -1,0 +1,38 @@
+{
+  "name": "radiant-robin-pensive-panther-themes",
+  "displayName": "Radiant Robin & Pensive Panther Themes",
+  "description": "Accessible Radiant Robin and Pensive Panther light/dark themes focused on WCAG AA contrast and long-session usability.",
+  "version": "0.0.2",
+  "publisher": "local-dev",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Radiant Robin Light",
+        "uiTheme": "vs",
+        "path": "./themes/Radiant-Robin-Light-color-theme.json"
+      },
+      {
+        "label": "Radiant Robin Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Radiant-Robin-Dark-color-theme.json"
+      },
+      {
+        "label": "Pensive Panther Light",
+        "uiTheme": "vs",
+        "path": "./themes/Pensive-Panther-Light-color-theme.json"
+      },
+      {
+        "label": "Pensive Panther Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Pensive-Panther-Dark-color-theme.json"
+      }
+    ]
+  }
+}
